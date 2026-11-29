@@ -11,8 +11,8 @@
 // Password e PACK con cui autenticarsi se la carta è protetta in scrittura.
 // Non sono leggibili dalla carta: vanno conosciuti. Il PACK serve a controllare
 // che la carta risponda come previsto dopo l'autenticazione.
-const uint8_t AUTH_PASSWORD[4] = { 0x07, 0x29, 0x92, 0x70 };
-const uint8_t AUTH_PACK[2]     = { 0x01, 0x37 };
+const uint8_t AUTH_PASSWORD[4] = { 0xFF, 0xFF, 0xFF, 0xFF };
+const uint8_t AUTH_PACK[2]     = { 0x00, 0x00 };
 
 // Valori di fabbrica (datasheet NXP): PWD = FFFFFFFF, PACK = 0000
 const uint8_t FACTORY_PASSWORD[4] = { 0xFF, 0xFF, 0xFF, 0xFF };
